@@ -1,4 +1,4 @@
-![Illustrated portrait of Suphanut Meeyindee](docs/header.jpg)
+![Illustration of Suphanut Meeyindee drawing a flowchart on a whiteboard. AI Engineer. Production LLM systems with evals and human review.](docs/header.jpg)
 
 # Hi, I'm Suphanut Meeyindee
 
